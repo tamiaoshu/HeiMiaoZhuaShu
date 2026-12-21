@@ -1,0 +1,407 @@
+{
+  "GestureTuning": [
+    {
+      "name": "LONG_PRESS_MILLIS",
+      "type": "Long",
+      "value": 300,
+      "description": "长按进入拖拽的时间（毫秒）"
+    },
+    {
+      "name": "TAP_SLOP_MULTIPLIER",
+      "type": "Float",
+      "value": 1.0,
+      "description": "系统点按位移阈值倍率"
+    },
+    {
+      "name": "PINCH_STEP_DP",
+      "type": "Float",
+      "value": 24.0,
+      "description": "捏合跨一级所需距离（dp）"
+    },
+    {
+      "name": "THREE_FINGER_SWIPE_DP",
+      "type": "Float",
+      "value": 48.0,
+      "description": "三指主轴触发距离（dp）"
+    },
+    {
+      "name": "MAX_PINCH_STEPS_PER_FRAME",
+      "type": "Int",
+      "value": 32,
+      "description": "单帧最多发出的捏合级数"
+    },
+    {
+      "name": "TRACKPAD_SLOW_GAIN",
+      "type": "Float",
+      "value": 1.0,
+      "description": "触控板慢滑增益"
+    },
+    {
+      "name": "TRACKPAD_FAST_GAIN",
+      "type": "Float",
+      "value": 4.0,
+      "description": "触控板快滑增益"
+    },
+    {
+      "name": "TRACKPAD_FAST_SPEED_DP_PER_SECOND",
+      "type": "Float",
+      "value": 700.0,
+      "description": "触控板达到快滑增益的速度（dp/s）"
+    },
+    {
+      "name": "PINCH_DOMINANCE_RATIO",
+      "type": "Float",
+      "value": 1.5,
+      "description": "捏合距离变化相对于平移的判定倍率"
+    },
+    {
+      "name": "SCROLL_DOMINANCE_RATIO",
+      "type": "Float",
+      "value": 0.75,
+      "description": "平移相对于捏合距离变化的判定倍率"
+    },
+    {
+      "name": "TWO_FINGER_NAVIGATION_DP",
+      "type": "Float",
+      "value": 48.0,
+      "description": "双指横滑导航触发距离（dp）；每轮只触发一次"
+    }
+  ],
+  "InputTuning": [
+    {
+      "name": "VOICE_CONFIRM_MILLIS",
+      "type": "Long",
+      "value": 2000,
+      "description": "语音输入框无变化后确认当前片段（毫秒）"
+    },
+    {
+      "name": "VOICE_IDLE_MILLIS",
+      "type": "Long",
+      "value": 30000,
+      "description": "语音输入无变化后自动退出（毫秒）"
+    },
+    {
+      "name": "VOICE_VOLUME_HOLD_MILLIS",
+      "type": "Long",
+      "value": 500,
+      "description": "长按音量上键进入语音的时长（毫秒）"
+    },
+    {
+      "name": "CLICK_GUARD_MILLIS",
+      "type": "Long",
+      "value": 100,
+      "description": "点击后陀螺仪位移保护（毫秒）"
+    },
+    {
+      "name": "MOTION_BUFFER_MILLIS",
+      "type": "Long",
+      "value": 12,
+      "description": "点击前保留的近期运动（毫秒）"
+    },
+    {
+      "name": "FAST_SENSOR_PERIOD_MICROS",
+      "type": "Int",
+      "value": 5000,
+      "description": "高速陀螺仪采样周期（微秒）"
+    },
+    {
+      "name": "HEARTBEAT_MILLIS",
+      "type": "Long",
+      "value": 500,
+      "description": "运行/暂停心跳间隔（毫秒）"
+    },
+    {
+      "name": "SENSOR_PERIOD_MICROS",
+      "type": "Int",
+      "value": 10000,
+      "description": "传感器请求周期（微秒）"
+    },
+    {
+      "name": "STATUS_INTERVAL_MILLIS",
+      "type": "Long",
+      "value": 1000,
+      "description": "安卓速率日志周期（毫秒）"
+    },
+    {
+      "name": "BACKGROUND_RELEASE_MILLIS",
+      "type": "Long",
+      "value": 250,
+      "description": "退后台发送安全消息的等待窗口（毫秒）"
+    },
+    {
+      "name": "WRITE_TIMEOUT_MILLIS",
+      "type": "Long",
+      "value": 1000,
+      "description": "GATT 写回调超时（毫秒）"
+    },
+    {
+      "name": "RECONNECT_MILLIS",
+      "type": "Long",
+      "value": 1500,
+      "description": "连接超时/重试周期（毫秒）"
+    },
+    {
+      "name": "HAPTIC_MILLIS",
+      "type": "Long",
+      "value": 12,
+      "description": "按下震动时长（毫秒）"
+    },
+    {
+      "name": "OUTBOX_CAPACITY",
+      "type": "Int",
+      "value": 64,
+      "description": "事件队列容量（包括抬键前位移屏障）"
+    },
+    {
+      "name": "DEDICATED_HANDSHAKE_MILLIS",
+      "type": "Long",
+      "value": 8000,
+      "description": "专用通道连接和首个HELLO确认超时（毫秒）"
+    }
+  ],
+  "ReceiverTuning": [
+    {
+      "name": "dragSensitivityRatio",
+      "type": "Double",
+      "value": 0.5,
+      "description": "左键拖拽精细模式最终位移倍率"
+    },
+    {
+      "name": "sensitivityChoices",
+      "type": "[Double]",
+      "value": [
+        0.5,
+        0.75,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "description": "灵敏度菜单档位"
+    },
+    {
+      "name": "deadzoneChoices",
+      "type": "[Double]",
+      "value": [
+        0.0,
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        5.0
+      ],
+      "description": "死区菜单档位（度/秒）"
+    },
+    {
+      "name": "scrollSpeedChoices",
+      "type": "[Double]",
+      "value": [
+        0.25,
+        0.5,
+        0.75,
+        1.0,
+        1.5,
+        2.0,
+        3.0
+      ],
+      "description": "两轴共用滚动速度菜单档位"
+    },
+    {
+      "name": "accelerationStrengthChoices",
+      "type": "[Double]",
+      "value": [
+        0.5,
+        1.0,
+        1.5
+      ],
+      "description": "加速强度弱/标准/强"
+    },
+    {
+      "name": "defaultSensitivity",
+      "type": "Double",
+      "value": 1.0,
+      "description": "无保存值时的灵敏度"
+    },
+    {
+      "name": "defaultDeadzone",
+      "type": "Double",
+      "value": 2.0,
+      "description": "无保存值时的死区（度/秒）"
+    },
+    {
+      "name": "defaultScrollSpeed",
+      "type": "Double",
+      "value": 1.0,
+      "description": "无保存值时的滚动速度"
+    },
+    {
+      "name": "defaultAccelerationEnabled",
+      "type": "Bool",
+      "value": true,
+      "description": "无保存值时启用角度加速"
+    },
+    {
+      "name": "defaultAccelerationStrength",
+      "type": "Double",
+      "value": 1.0,
+      "description": "无保存值时的加速强度"
+    },
+    {
+      "name": "defaultDragPrecisionEnabled",
+      "type": "Bool",
+      "value": true,
+      "description": "无保存值时启用拖拽精细"
+    },
+    {
+      "name": "slowGain",
+      "type": "Double",
+      "value": 14.0,
+      "description": "角度映射慢速像素增益"
+    },
+    {
+      "name": "fastGain",
+      "type": "Double",
+      "value": 42.0,
+      "description": "角度映射快速像素增益"
+    },
+    {
+      "name": "fastSpeed",
+      "type": "Double",
+      "value": 120.0,
+      "description": "角度增益插值的速度上限（度/秒）"
+    },
+    {
+      "name": "maxMotionGap",
+      "type": "Double",
+      "value": 0.25,
+      "description": "运动包断流丢弃阈值（秒）"
+    },
+    {
+      "name": "doubleClickDistance",
+      "type": "Double",
+      "value": 4.0,
+      "description": "系统双击时限内的光标距离阈值（点）"
+    },
+    {
+      "name": "cursorResyncDistance",
+      "type": "Double",
+      "value": 2.0,
+      "description": "光标回读重同步距离（点）"
+    },
+    {
+      "name": "cursorRecentTargets",
+      "type": "Int",
+      "value": 8,
+      "description": "光标历史目标缓冲数"
+    },
+    {
+      "name": "smoothingInterval",
+      "type": "Double",
+      "value": 0.025,
+      "description": "角度位移平滑时间（秒）"
+    },
+    {
+      "name": "fastSmoothingInterval",
+      "type": "Double",
+      "value": 0.012,
+      "description": "安卓高速输入的平滑时间（秒）"
+    },
+    {
+      "name": "renderInterval",
+      "type": "Double",
+      "value": 0.008333333333333333,
+      "description": "角度光标输出周期（秒）"
+    },
+    {
+      "name": "statusInterval",
+      "type": "Double",
+      "value": 1.0,
+      "description": "Mac 每秒状态日志间隔（秒）"
+    },
+    {
+      "name": "safetyInterval",
+      "type": "Double",
+      "value": 0.1,
+      "description": "失联松键检查周期（秒）"
+    },
+    {
+      "name": "inputTimeout",
+      "type": "Double",
+      "value": 1.5,
+      "description": "无包输入会话失效阈值（秒）"
+    },
+    {
+      "name": "magnificationStep",
+      "type": "Double",
+      "value": 0.1,
+      "description": "每一级原生捏合变化量绝对值"
+    },
+    {
+      "name": "navigationAXTimeout",
+      "type": "Double",
+      "value": 0.1,
+      "description": "导航单次辅助功能查询超时（秒）"
+    },
+    {
+      "name": "navigationSearchBudget",
+      "type": "Double",
+      "value": 0.7,
+      "description": "导航可访问树查找预算（秒）"
+    },
+    {
+      "name": "navigationMaxNodes",
+      "type": "Int",
+      "value": 2000,
+      "description": "导航可访问树节点上限"
+    },
+    {
+      "name": "navigationMaxDepth",
+      "type": "Int",
+      "value": 24,
+      "description": "导航可访问树深度上限"
+    }
+  ],
+  "HidTuning": [
+    {
+      "name": "SCROLL_PIXELS_PER_TICK",
+      "type": "Double",
+      "value": 24.0,
+      "description": "触摸滚动像素换为HID滚轮刻度"
+    },
+    {
+      "name": "RETRY_MILLIS",
+      "type": "Long",
+      "value": 1000,
+      "description": "HID恢复间隔（毫秒）"
+    },
+    {
+      "name": "OPERATION_TIMEOUT_MILLIS",
+      "type": "Long",
+      "value": 8000,
+      "description": "代理/注册/连接单阶段超时（毫秒）"
+    },
+    {
+      "name": "REPORT_INTERVAL_MILLIS",
+      "type": "Long",
+      "value": 8,
+      "description": "HID报告泵周期（毫秒）"
+    },
+    {
+      "name": "MAX_RECOVERY_ATTEMPTS",
+      "type": "Int",
+      "value": 3,
+      "description": "连续恢复失败上限"
+    },
+    {
+      "name": "DISCOVERABLE_SECONDS",
+      "type": "Int",
+      "value": 300,
+      "description": "系统可发现请求时长（秒）"
+    },
+    {
+      "name": "DEDICATED_RELEASE_GRACE_MILLIS",
+      "type": "Long",
+      "value": 1600,
+      "description": "切通用方式前等待旧专用输入租约释放（毫秒）"
+    }
+  ]
+}

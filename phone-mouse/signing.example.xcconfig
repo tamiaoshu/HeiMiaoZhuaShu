@@ -1,0 +1,4 @@
+// 复制为 signing.local.xcconfig，填写 Xcode 中你自己的免费个人团队。
+DEVELOPMENT_TEAM = YOURTEAMID
+// 若标识符已被占用，请换成你自己的唯一值。
+PRODUCT_BUNDLE_IDENTIFIER = local.phonemouse.ios

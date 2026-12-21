@@ -1,0 +1,14 @@
+.DS_Store
+*.keystore
+*.jks
+*.p12
+*.p8
+*.pass
+*.mobileprovision
+.env
+.env.*
+*.local.xcconfig
+*.apk
+*.apk.idsig
+.remote-photos/
+.speech/

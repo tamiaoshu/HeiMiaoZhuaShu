@@ -1,0 +1,47 @@
+name: PhoneMouse
+options:
+  developmentLanguage: zh-Hans
+  deploymentTarget:
+    iOS: "17.0"
+packages:
+  PhoneMousePackage:
+    path: .
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+targets:
+  PhoneMouse:
+    type: application
+    platform: iOS
+    sources:
+      - PhoneApp
+    dependencies:
+      - package: PhoneMousePackage
+        product: PhoneMouseCore
+    info:
+      path: PhoneApp/Info.plist
+      properties:
+        CFBundleDisplayName: PhoneMouse
+        NSMotionUsageDescription: 读取手机转动，用于移动 Mac 光标。
+        NSBluetoothAlwaysUsageDescription: 通过蓝牙将手机转动发送给你的 Mac。
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.phonemouse.ios
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: NO
+        SUPPORTS_MACCATALYST: NO
+schemes:
+  PhoneMouse:
+    build:
+      targets:
+        PhoneMouse: all
+    run:
+      config: Debug

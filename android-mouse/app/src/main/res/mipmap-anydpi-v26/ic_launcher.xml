@@ -1,0 +1,7 @@
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@drawable/launcher_mint" />
+    <!-- 系统裁剪图标的外围，给猫耳、猫尾和小鼠留出空间。 -->
+    <foreground>
+        <inset android:drawable="@drawable/black_cat_mouse" android:inset="15%" />
+    </foreground>
+</adaptive-icon>

@@ -1,0 +1,7 @@
+.build/
+.swiftpm/
+build/
+*.xcodeproj/
+PhoneApp/Info.plist
+signing.local.xcconfig
+.DS_Store

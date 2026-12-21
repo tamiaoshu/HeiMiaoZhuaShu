@@ -1,0 +1,13 @@
+.gradle/
+.gradle-user-home/
+**/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+.kotlin/
+
+# 校验后缓存的离线语音引擎及模型
+.speech/
+# 私人设备使用的原始参考图，公开构建只带可再分发的样本和特征。
+.remote-photos/
